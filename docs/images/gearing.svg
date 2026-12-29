@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" width="860" height="370" font-family="Helvetica,Arial,sans-serif" role="img"><title>M-07 gear ratios</title><desc>Bar chart of eight gear ratios from 6.80 to 4.81</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="370" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">M-07 gear ratios</text>
+<text x="24" y="62" font-size="13" fill="#475569" text-anchor="start" font-weight="400">Bigger number: more pull, less top speed. Smaller number: more top speed, hotter motor.</text>
+<text x="170" y="94" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">17T</text>
+<rect x="182" y="78" width="430.0" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="622.0" y="94" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">6.8:1</text>
+<text x="170" y="124" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">18T</text>
+<rect x="182" y="108" width="405.9705882352941" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="597.9705882352941" y="124" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">6.42:1</text>
+<text x="170" y="154" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">19T</text>
+<rect x="182" y="138" width="384.47058823529414" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="576.4705882352941" y="154" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">6.08:1</text>
+<text x="170" y="184" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">20T</text>
+<rect x="182" y="168" width="365.50000000000006" height="22" rx="3" fill="#1d4ed8" stroke="none" stroke-width="0"/>
+<text x="557.5" y="184" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">5.78:1   kit pack 50356</text>
+<text x="170" y="214" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">21T</text>
+<rect x="182" y="198" width="347.79411764705884" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="539.7941176470588" y="214" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">5.5:1</text>
+<text x="170" y="244" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">22T</text>
+<rect x="182" y="228" width="331.9852941176471" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="523.9852941176471" y="244" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">5.25:1</text>
+<text x="170" y="274" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">23T</text>
+<rect x="182" y="258" width="317.44117647058823" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="509.44117647058823" y="274" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">5.02:1</text>
+<text x="170" y="304" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">24T</text>
+<rect x="182" y="288" width="304.1617647058823" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="496.1617647058823" y="304" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">4.81:1</text>
+<text x="24" y="356" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">Ratio = 37 / pinion x 3.1221, from the M-07 manual. 0.6 module pinions.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" width="900" height="336" font-family="Helvetica,Arial,sans-serif" role="img"><title>Four ways to build an M-07</title><desc>Four columns: club racer, M-07R replica, low grip and high grip</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="336" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Four ways to build an M-07</text>
+<rect x="24.0" y="56" width="202.5" height="234" rx="8" fill="#bbf7d0" stroke="#64748b" stroke-width="1.5"/>
+<text x="125.25" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Club racer</text>
+<text x="125.25" y="116" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Good tyres</text>
+<text x="125.25" y="146" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">TRF short dampers 42273</text>
+<text x="125.25" y="176" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Stabilisers 54757</text>
+<text x="125.25" y="206" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Clamp hubs 53823</text>
+<text x="125.25" y="236" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Heat sink 54759</text>
+<rect x="240.5" y="56" width="202.5" height="234" rx="8" fill="#bfdbfe" stroke="#64748b" stroke-width="1.5"/>
+<text x="341.75" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">M-07R replica</text>
+<text x="341.75" y="116" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Lower deck 54812</text>
+<text x="341.75" y="146" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">C parts 54810</text>
+<text x="341.75" y="176" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">D parts 54811</text>
+<text x="341.75" y="206" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">DCJ shafts 42312</text>
+<text x="341.75" y="236" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Dampers 42102</text>
+<text x="341.75" y="266" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Stabilisers 54757</text>
+<rect x="457.0" y="56" width="202.5" height="234" rx="8" fill="#fde68a" stroke="#64748b" stroke-width="1.5"/>
+<text x="558.25" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Low grip</text>
+<text x="558.25" y="116" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Softer springs</text>
+<text x="558.25" y="146" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Thinner diff oil</text>
+<text x="558.25" y="176" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Tyre warmers if allowed</text>
+<text x="558.25" y="206" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Rear toe-in 3.2 degrees</text>
+<rect x="673.5" y="56" width="202.5" height="234" rx="8" fill="#ddd6fe" stroke="#64748b" stroke-width="1.5"/>
+<text x="774.75" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">High grip</text>
+<text x="774.75" y="116" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Harder springs</text>
+<text x="774.75" y="146" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Thicker diff oil</text>
+<text x="774.75" y="176" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Stabilisers front and rear</text>
+<text x="774.75" y="206" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Lower ride height</text>
+<text x="774.75" y="236" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Reinforced arms 54811</text>
+<text x="24" y="318" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">Work down a column. Drive the car between steps.</text>
+</svg>

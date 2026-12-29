@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" font-family="Helvetica,Arial,sans-serif" role="img"><title>M-07 rear toe-in</title><desc>Three rear axle views with 0, 1 and 2 washers per side giving 2.0, 2.6 and 3.2 degrees</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="300" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">M-07 rear toe-in</text>
+<g transform="rotate(-4.4 75 150)"><rect x="58" y="108" width="34" height="84" rx="7" fill="#475569" stroke="#0f172a"/></g>
+<line x1="150" y1="150" x2="92" y2="150" stroke="#334155" stroke-width="4"/>
+<g transform="rotate(4.4 225 150)"><rect x="208" y="108" width="34" height="84" rx="7" fill="#475569" stroke="#0f172a"/></g>
+<line x1="150" y1="150" x2="208" y2="150" stroke="#334155" stroke-width="4"/>
+<rect x="128" y="128" width="44" height="44" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="150" y="228" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">2.0 degrees each side</text>
+<text x="150" y="248" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">No washers</text>
+<g transform="rotate(-5.720000000000001 355 150)"><rect x="338" y="108" width="34" height="84" rx="7" fill="#475569" stroke="#0f172a"/></g>
+<line x1="430" y1="150" x2="372" y2="150" stroke="#334155" stroke-width="4"/>
+<rect x="403" y="170" width="6" height="16" rx="1" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<g transform="rotate(5.720000000000001 505 150)"><rect x="488" y="108" width="34" height="84" rx="7" fill="#475569" stroke="#0f172a"/></g>
+<line x1="430" y1="150" x2="488" y2="150" stroke="#334155" stroke-width="4"/>
+<rect x="451" y="170" width="6" height="16" rx="1" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<rect x="408" y="128" width="44" height="44" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="430" y="228" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">2.6 degrees each side</text>
+<text x="430" y="248" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">1 washer per side</text>
+<g transform="rotate(-7.040000000000001 635 150)"><rect x="618" y="108" width="34" height="84" rx="7" fill="#475569" stroke="#0f172a"/></g>
+<line x1="710" y1="150" x2="652" y2="150" stroke="#334155" stroke-width="4"/>
+<rect x="683" y="170" width="6" height="16" rx="1" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<rect x="675" y="170" width="6" height="16" rx="1" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<g transform="rotate(7.040000000000001 785 150)"><rect x="768" y="108" width="34" height="84" rx="7" fill="#475569" stroke="#0f172a"/></g>
+<line x1="710" y1="150" x2="768" y2="150" stroke="#334155" stroke-width="4"/>
+<rect x="731" y="170" width="6" height="16" rx="1" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<rect x="739" y="170" width="6" height="16" rx="1" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<rect x="688" y="128" width="44" height="44" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="710" y="228" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">3.2 degrees each side</text>
+<text x="710" y="248" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">2 washers per side (kit)</text>
+<text x="24" y="284" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">Front of the car is at the top. Angles are exaggerated. Use the same number of washers on both sides.</text>
+</svg>
